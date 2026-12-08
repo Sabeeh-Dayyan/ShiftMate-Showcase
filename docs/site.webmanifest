@@ -1,0 +1,8 @@
+{
+  "name": "ShiftMate",
+  "short_name": "ShiftMate",
+  "icons": [{ "src": "assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }],
+  "theme_color": "#1F2A44",
+  "background_color": "#F7F7F5",
+  "display": "browser"
+}

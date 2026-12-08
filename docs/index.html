@@ -1,39 +1,425 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ShiftMate: rotas, time clock and team updates</title><meta name="description" content="ShiftMate: rotas, time clock and team updates for shift-based teams.">
-<style>
-:root{--ink:#1F2A44;--ember:#BF4A1C;--bg:#F7F7F5;--card:#fff;--text:#1B1C1F;--muted:#4A4E57;--line:#D9DBE0}
-@media (prefers-color-scheme:dark){:root{--bg:#111317;--card:#1A1D22;--text:#E3E4E8;--muted:#B5B9C2;--line:#2E3239;--ember:#FFB595}}
-*{box-sizing:border-box}body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text)}
-header{background:linear-gradient(135deg,#2E3B57,#1F2A44 60%,#3A1E1A);color:#fff}
-.wrap{max-width:860px;margin:0 auto;padding:0 20px}
-nav{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;padding:14px 0}
-nav a{color:#C6CEDF;text-decoration:none;font-weight:600;font-size:15px}nav a.brand{color:#fff;font-size:18px;margin-right:auto;display:flex;align-items:center;gap:8px}
-nav a[aria-current]{color:#FFB595}
-.hero{padding:28px 0 40px}.hero h1{font-size:clamp(28px,6vw,44px);line-height:1.15;margin:0 0 12px}.hero p{color:#C6CEDF;font-size:18px;max-width:620px;margin:0}
-main{padding:28px 0 60px}h1{font-size:clamp(26px,5vw,36px);line-height:1.2}h2{font-size:22px;margin-top:36px}h3{font-size:18px;margin-top:24px}
-a{color:var(--ember)}.muted{color:var(--muted)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:14px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
-.btn{display:inline-block;background:#BF4A1C;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700}
-table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-.price{font-size:30px;font-weight:800}footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--muted)}
-.logo{width:28px;height:28px}
-</style></head>
-<body><header><div class="wrap"><nav><a class="brand" href="index.html"><svg class="logo" viewBox="21 21 66 66" aria-hidden="true"><rect x="21" y="21" width="66" height="66" rx="16" fill="#E0592A"/><path d="M72.79 47.16A20 20 0 1 1 64 36.68" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M45 54l7 7 18-21" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>ShiftMate</a><a href="pricing.html">Pricing</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav><div class="hero"><h1>Rotas, time clock and team updates in one place</h1><p>ShiftMate keeps shift-based teams like cafés, restaurants and shops organised, so everyone knows where they need to be.</p></div></div></header>
-<main><div class="wrap">
-<img src="img/banner.jpg" alt="ShiftMate screens: manager dashboard, weekly rota, time clock and timesheet approval" style="width:100%;border-radius:16px">
-<div class="grid" style="margin-top:20px">
-<div class="card"><h3 style="margin-top:0">Rotas in minutes</h3><p>Plan the week, publish with one tap, and let staff pick up open shifts or swap with a coworker.</p></div>
-<div class="card"><h3 style="margin-top:0">A time clock that checks location</h3><p>Staff clock in on their phone. ShiftMate checks they're at work, only at that moment.</p></div>
-<div class="card"><h3 style="margin-top:0">Timesheets ready for payroll</h3><p>See late starts and missing clock-outs, correct with a note, approve in bulk and export.</p></div>
-<div class="card"><h3 style="margin-top:0">Leave and availability</h3><p>Requests, balances and approvals in one place, with conflicts flagged on the rota.</p></div>
-<div class="card"><h3 style="margin-top:0">Team updates</h3><p>News with photos and video, documents to read and confirm, and tasks for each shift.</p></div>
-<div class="card"><h3 style="margin-top:0">Pay rates, kept private</h3><p>Rates per job and per person, visible only to the people you choose. Every view is logged.</p></div>
-</div>
-<p style="margin-top:24px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.shiftmate.app">Get it on Google Play</a></p>
-<p class="muted">30-day free trial with every feature. No card needed.</p>
-</div></main>
-<footer><div class="wrap">ShiftMate is provided by Sabeeh Dayyan. Contact: <a href="mailto:sabeehdayyanofficial@gmail.com">sabeehdayyanofficial@gmail.com</a> ·
-<a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="delete-account.html">Delete your account</a></div></footer>
-</body></html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShiftMate: staff rota, time clock and timesheets for shift-based teams</title>
+  <meta name="description" content="Plan the rota, clock staff in and out with a location check, and get timesheets ready for payroll. Built for cafés, restaurants, bars and shops. 30-day free trial, no card needed.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://sabeeh-dayyan.github.io/ShiftMate-Showcase/">
+  <meta name="theme-color" content="#1F2A44">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ShiftMate">
+  <meta property="og:title" content="ShiftMate: staff rota, time clock and timesheets for shift-based teams">
+  <meta property="og:description" content="Plan the rota, clock staff in and out with a location check, and get timesheets ready for payroll. Built for cafés, restaurants, bars and shops. 30-day free trial, no card needed.">
+  <meta property="og:url" content="https://sabeeh-dayyan.github.io/ShiftMate-Showcase/">
+  <meta property="og:image" content="https://sabeeh-dayyan.github.io/ShiftMate-Showcase/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css?v=ebfd252b91">
+  <script src="assets/js/site.js?v=f3b79bbd3e" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ShiftMate",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Android",
+    "description": "Rotas, time clock, timesheets, leave and team updates for shift-based businesses.",
+    "url": "https://sabeeh-dayyan.github.io/ShiftMate-Showcase/",
+    "offers": {
+      "@type": "AggregateOffer",
+      "priceCurrency": "GBP",
+      "lowPrice": "2.79",
+      "highPrice": "4.79",
+      "offerCount": "2"
+    }
+  }
+  </script>
+</head>
+<body class="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="brand" href="./" aria-label="ShiftMate home">
+        <svg class="brand__mark" viewBox="21 21 66 66" aria-hidden="true"><rect x="21" y="21" width="66" height="66" rx="16" fill="#E0592A"/><path d="M72.79 47.16A20 20 0 1 1 64 36.68" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M45 54l7 7 18-21" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="brand__name">ShiftMate</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul class="site-nav__links">
+          <li><a href="features.html">Features</a></li>
+<li><a href="pricing.html">Pricing</a></li>
+<li><a href="security.html">Security</a></li>
+<li><a href="support.html">Support</a></li>
+        </ul>
+        <div class="site-nav__actions">
+          <a class="link-quiet" href="get-started.html#demo">Try the demo</a>
+          <a class="btn btn--primary" href="get-started.html">Start free trial</a>
+        </div>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <h1><span class="line">Every shift covered.</span> <span class="line">Every hour accounted for.</span></h1>
+          <p class="hero__lede">ShiftMate is the rota, time clock and team noticeboard for businesses that run on shifts. Plan the week in minutes, know who's actually at work, and hand payroll timesheets you can trust.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg" href="get-started.html">Start your free trial</a>
+            <a class="btn btn--secondary btn--lg" href="get-started.html#demo">Try the demo</a>
+          </div>
+          <ul class="hero__note">
+            <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>30 days free, every feature</li>
+            <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>No card needed</li>
+            <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Set up in an afternoon</li>
+          </ul>
+        </div>
+        <div class="showcase" aria-label="ShiftMate on a tablet and a phone">
+          <div class="showcase__tablet">
+            <img src="assets/img/screens/rota-tablet.webp" width="1600" height="919" alt="The weekly rota on a tablet: staff down the side, days across the top, shifts colour-coded by area." fetchpriority="high">
+          </div>
+          <div class="showcase__phone device-phone">
+            <img src="assets/img/screens/clock.webp" width="640" height="1327" alt="The time clock on a phone: clocked in at Riverside Café, with Start break and Clock out buttons.">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="strip">
+      <div class="container strip__inner">
+        <p class="strip__label">Made for teams who work in shifts</p>
+        <ul class="strip__list">
+          <li>Cafés</li><li>Restaurants</li><li>Bars and pubs</li><li>Shops</li><li>Hotels</li><li>Leisure</li>
+        </ul>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container contrast">
+        <div class="contrast__intro" data-reveal>
+          <span class="eyebrow">Why ShiftMate</span>
+          <h2>Your rota shouldn't live in a spreadsheet, a group chat and your head.</h2>
+          <p>Most small teams run on a patchwork of tools that don't talk to each other. ShiftMate puts the rota, attendance, leave and team updates in one app that managers and staff both actually use.</p>
+        </div>
+        <div data-reveal>
+          <div class="contrast__head" aria-hidden="true"><span>Before</span><span>With ShiftMate</span></div>
+          <ul class="contrast__rows">
+            <li><span class="before">Rota sent as a photo to the group chat</span><span class="after">Published in one tap; everyone is notified</span></li>
+            <li><span class="before">"Can anyone cover Saturday?" at 11pm</span><span class="after">Open shifts go to qualified, available staff</span></li>
+            <li><span class="before">Swaps agreed in DMs you never see</span><span class="after">Swaps need your approval before they count</span></li>
+            <li><span class="before">Paper sign-in sheet by the till</span><span class="after">Clock in on their phone, checked against your location</span></li>
+            <li><span class="before">Chasing hours before payroll</span><span class="after">Timesheets flagged, approved and exported</span></li>
+            <li><span class="before">Holiday requests on sticky notes</span><span class="after">Leave requests, balances and clashes in one place</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white section--bordered" id="product">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">The product</span>
+          <h2>One app, from the rota to payroll.</h2>
+          <p>Everything a shift-based business needs day to day, designed for the phone in your pocket.</p>
+        </div>
+
+        <article class="feature" data-reveal>
+          <div class="feature__copy">
+            <span class="feature__tag"><i></i>Scheduling</span>
+            <h3 class="h2-sm">Plan next week in minutes, not an evening.</h3>
+            <p>Build the rota across one site or many. Start from last week, fill the gaps, and publish when you're ready. Your team sees their shifts the moment you do.</p>
+            <ul class="feature__list">
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Copy last week</strong> and adjust, instead of starting from scratch.</span></li>
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Leave and availability on the rota</strong>, so you don't book someone who's away.</span></li>
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Open shifts and swaps</strong> go only to people trained for that area and free at that time.</span></li>
+            </ul>
+          </div>
+          <div class="feature__media">
+            <div class="feature__panel feature__panel--ember">
+              <div class="device-phone"><img src="assets/img/screens/rota.webp" width="640" height="1327" alt="The rota on a phone, showing a week of shifts for each team member." loading="lazy"></div>
+            </div>
+            <div class="callout"><strong>Rota published</strong><span>7 people notified about next week</span></div>
+          </div>
+        </article>
+
+        <article class="feature feature--flip" data-reveal>
+          <div class="feature__copy">
+            <span class="feature__tag"><i></i>Time clock</span>
+            <h3 class="h2-sm">Know who's in without standing at the door.</h3>
+            <p>Staff clock in and out on their own phone. ShiftMate checks they're at work at that moment, and only at that moment. No tracking in the background, no extra hardware.</p>
+            <ul class="feature__list">
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Location check</strong> against a clock-in radius you set for each site.</span></li>
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Breaks recorded</strong> as they happen, with an optional clock-in photo.</span></li>
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Live attendance</strong>: who's on shift, on a break, late or not yet in.</span></li>
+            </ul>
+          </div>
+          <div class="feature__media">
+            <div class="feature__panel feature__panel--teal">
+              <div class="device-phone"><img src="assets/img/screens/today.webp" width="640" height="1327" alt="The manager's Today screen, with tasks that need attention and live attendance." loading="lazy"></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature" data-reveal>
+          <div class="feature__copy">
+            <span class="feature__tag"><i></i>Timesheets</span>
+            <h3 class="h2-sm">Payroll-ready on Monday morning.</h3>
+            <p>Every clock-in becomes a timesheet automatically. ShiftMate flags what needs a second look, so you check the exceptions instead of every line.</p>
+            <ul class="feature__list">
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Late starts, early finishes and missing clock-outs</strong> are highlighted.</span></li>
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Corrections keep a note</strong> of who changed what, and why.</span></li>
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Approve in bulk and export</strong> a CSV for your payroll provider.</span></li>
+            </ul>
+          </div>
+          <div class="feature__media">
+            <div class="feature__panel">
+              <div class="device-phone"><img src="assets/img/screens/timesheets.webp" width="640" height="1327" alt="Timesheets waiting for approval, with late and missing clock-out flags." loading="lazy"></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature feature--flip" data-reveal>
+          <div class="feature__copy">
+            <span class="feature__tag"><i></i>Team updates</span>
+            <h3 class="h2-sm">Everyone on the same page, without the group chat.</h3>
+            <p>Share news with photos and video, send documents people need to read and confirm, and set tasks for a shift. Important things don't get lost under memes.</p>
+            <ul class="feature__list">
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Read confirmations</strong> for policies, menus and safety notes.</span></li>
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Tasks</strong> assigned to a person or a shift, ticked off in the app.</span></li>
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Kudos</strong> to thank someone who covered a shift or went the extra mile.</span></li>
+            </ul>
+          </div>
+          <div class="feature__media">
+            <div class="feature__panel feature__panel--ink">
+              <div class="device-phone"><img src="assets/img/screens/updates.webp" width="640" height="1327" alt="The team news feed with a post from a manager and a document to confirm." loading="lazy"></div>
+            </div>
+          </div>
+        </article>
+
+        <p style="margin-top: clamp(3rem, 2rem + 3vw, 5rem)"><a class="link-arrow" href="features.html">See every feature</a></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">For the whole team</span>
+          <h2>Built for the people running the shift, and the people working it.</h2>
+        </div>
+        <div class="split" data-reveal>
+          <div class="split__card">
+            <h3>For owners and managers</h3>
+            <p>Less admin, fewer surprises, better information for payroll.</p>
+            <ul>
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Approve swaps, leave and timesheets from your phone</span></li>
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>One view across every location you manage</span></li>
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Give team leaders extra permissions without making them managers</span></li>
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pay rates per job and per person, kept private <span class="pill-pro">PRO</span></span></li>
+            </ul>
+          </div>
+          <div class="split__card">
+            <h3>For your team</h3>
+            <p>A free app that makes their working week easier, so they actually open it.</p>
+            <ul>
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Their next shift on the home screen, with a reminder before it starts</span></li>
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pick up extra hours or swap with a coworker in a few taps</span></li>
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Request time off and see what's left of their allowance</span></li>
+              <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Their hours this week and how often they're on time</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white section--bordered">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Getting started</span>
+          <h2>Up and running before your next shift.</h2>
+        </div>
+        <ol class="steps" data-reveal>
+          <li>
+            <h3>Create your workplace</h3>
+            <p>Download ShiftMate, add your business, your locations and the areas people work in, like kitchen or front of house.</p>
+          </li>
+          <li>
+            <h3>Invite your team</h3>
+            <p>Share an invite code. Staff download the app, enter the code and they're in, with the right access for their role.</p>
+          </li>
+          <li>
+            <h3>Publish your first rota</h3>
+            <p>Add shifts, publish, and your team is notified. From then on, clock-ins become timesheets on their own.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="quotes-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">What teams say</span>
+          <h2 id="quotes-title">Less time on the rota. More time running the place.</h2>
+        </div>
+        <div class="quotes" data-reveal>
+
+      <figure class="quote quote--sample">
+        <span class="quote__sample">Sample quote, replace before launch</span>
+        <blockquote><p>Sunday evenings used to disappear into the rota. Now I copy last week, move a few shifts and publish before dinner. The team stopped messaging me to ask when they&#x27;re working.</p></blockquote>
+        <figcaption>
+          <span class="quote__avatar" aria-hidden="true">SO</span>
+          <span><strong>Sample Owner</strong><br><span class="muted">Owner, Independent café</span></span>
+        </figcaption>
+      </figure>
+
+      <figure class="quote quote--sample">
+        <span class="quote__sample">Sample quote, replace before launch</span>
+        <blockquote><p>Payroll was a week of chasing paper sign-in sheets. With ShiftMate I only look at the flagged timesheets, approve the rest in one go and send the export to our accountant.</p></blockquote>
+        <figcaption>
+          <span class="quote__avatar" aria-hidden="true">SM</span>
+          <span><strong>Sample Manager</strong><br><span class="muted">General manager, Restaurant, two sites</span></span>
+        </figcaption>
+      </figure>
+
+      <figure class="quote quote--sample">
+        <span class="quote__sample">Sample quote, replace before launch</span>
+        <blockquote><p>Swapping a shift used to mean a group chat and hoping my manager saw it. Now I offer it, someone qualified picks it up, and it&#x27;s approved the same day.</p></blockquote>
+        <figcaption>
+          <span class="quote__avatar" aria-hidden="true">ST</span>
+          <span><strong>Sample Team Member</strong><br><span class="muted">Barista, Coffee shop</span></span>
+        </figcaption>
+      </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--ink">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Privacy and security</span>
+          <h2>Your team's information, handled with care.</h2>
+          <p>Rotas and timesheets hold personal information. We built ShiftMate so you can be confident about where it goes and who sees it.</p>
+        </div>
+        <div class="facts" data-reveal>
+          <div><h3>Separate by design</h3><p>Each workplace's data is kept apart, and what people see follows their role, enforced on our servers.</p></div>
+          <div><h3>No background tracking</h3><p>Location is checked only at the moment someone clocks in or out. Never in between.</p></div>
+          <div><h3>Pay stays private</h3><p>Team members never see pay rates. Managers see them only for their own locations, and every view is logged.</p></div>
+          <div><h3>Delete any time</h3><p>Anyone can delete their account from the app. We don't sell data or use it for advertising.</p></div>
+        </div>
+        <p style="margin-top: var(--s-7)"><a class="link-arrow" style="color:#FFB595" href="security.html">How we protect your data</a></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container faq-layout">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Questions</span>
+          <h2>Good to know</h2>
+          <p>Something else on your mind? <a href="support.html#contact">Ask us</a>; a real person replies, usually within one working day.</p>
+        </div>
+        <div class="faq" data-reveal>
+          <details>
+            <summary>How much does ShiftMate cost?</summary>
+            <div class="answer"><p>Basic is £2.79 and Pro is £4.79 per active user a month, with a £9 monthly minimum. You only pay for people who actually worked that month, and yearly billing gives you two months free. <a href="pricing.html">See pricing</a>.</p></div>
+          </details>
+          <details>
+            <summary>What happens when my free trial ends?</summary>
+            <div class="answer"><p>Nothing is charged automatically: there's no card on file. We'll email you before the trial ends about choosing a plan. If you don't, everyone can still sign in and see everything, changes pause, and staff can keep clocking in and out for 7 days so nobody is caught out mid-shift.</p></div>
+          </details>
+          <details>
+            <summary>Do my staff have to pay or use their own phones?</summary>
+            <div class="answer"><p>The app is free for staff to download; the business pays for the plan. Most teams use their own phones, on Android 8 or newer.</p></div>
+          </details>
+          <details>
+            <summary>Does ShiftMate track where my staff are?</summary>
+            <div class="answer"><p>No. Location is read only at the moment someone taps Clock in, Start or End break, or Clock out, and only if you've set a clock-in point for that site. It never runs in the background.</p></div>
+          </details>
+          <details>
+            <summary>Can I use it across more than one site?</summary>
+            <div class="answer"><p>Yes. Add as many locations as you need, each with its own clock-in point and areas. Managers can be limited to the sites they run.</p></div>
+          </details>
+          <details>
+            <summary>Is there an iPhone app?</summary>
+            <div class="answer"><p>ShiftMate is on Android today, and the iPhone app is in development. If some of your team use iPhones, <a href="support.html?topic=demo#contact">let us know</a> and we'll tell you as soon as it's ready.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cta" data-reveal>
+          <div>
+            <h2>Try it with your team this week.</h2>
+            <p>30 days free with every feature. No card, no sales call, no contract.</p>
+          </div>
+          <div class="cta__actions">
+            <a class="btn btn--on-ink btn--lg" href="get-started.html">Start free trial</a>
+            <a class="btn btn--ghost-ink btn--lg" href="pricing.html">See pricing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="brand brand--light" href="./" aria-label="ShiftMate home">
+            <svg class="brand__mark" viewBox="21 21 66 66" aria-hidden="true"><rect x="21" y="21" width="66" height="66" rx="16" fill="#E0592A"/><path d="M72.79 47.16A20 20 0 1 1 64 36.68" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M45 54l7 7 18-21" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="brand__name">ShiftMate</span>
+          </a>
+          <p>Rotas, time clock and team updates for businesses that run on shifts.</p>
+        </div>
+        <nav class="site-footer__cols" aria-label="Footer">
+          <div>
+            <h2>Product</h2>
+            <ul>
+              <li><a href="features.html">Features</a></li>
+              <li><a href="pricing.html">Pricing</a></li>
+              <li><a href="security.html">Security</a></li>
+              <li><a href="get-started.html">Get the app</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Help</h2>
+            <ul>
+              <li><a href="support.html">Support</a></li>
+              <li><a href="support.html#contact">Contact us</a></li>
+              <li><a href="delete-account.html">Delete your account</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Legal</h2>
+            <ul>
+              <li><a href="privacy.html">Privacy policy</a></li>
+              <li><a href="terms.html">Terms of service</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© 2026 ShiftMate. Provided by Sabeeh Dayyan.</p>
+        <p><a href="mailto:sabeehdayyanofficial@gmail.com">sabeehdayyanofficial@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
