@@ -2,6 +2,7 @@
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
+  
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support · ShiftMate</title>
   <meta name="description" content="Answers to common questions about ShiftMate, and how to contact us. We usually reply within one working day.">
@@ -22,9 +23,8 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
-  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/site.css?v=39465f1296">
-  <script src="assets/js/site.js?v=e2d625be5b" defer></script>
+  <link rel="stylesheet" href="assets/css/site.css?v=2730b607ec">
+  <script src="assets/js/site.js?v=110ba78af1" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -49,7 +49,7 @@
 
   <header class="site-header" data-header>
     <div class="container site-header__inner">
-      <a class="brand" href="./" aria-label="ShiftMate home">
+      <a class="brand" href="index.html" aria-label="ShiftMate home">
         <svg class="brand__mark" viewBox="21 21 66 66" aria-hidden="true"><rect x="21" y="21" width="66" height="66" rx="16" fill="#E0592A"/><path d="M72.79 47.16A20 20 0 1 1 64 36.68" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M45 54l7 7 18-21" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <span class="brand__name">ShiftMate</span>
       </a>
@@ -59,6 +59,7 @@
           <li><a href="features.html">Features</a></li>
 <li><a href="pricing.html">Pricing</a></li>
 <li><a href="security.html">Security</a></li>
+<li><a href="about.html">About</a></li>
 <li><a href="support.html" aria-current="page">Support</a></li>
         </ul>
         <div class="site-nav__actions">
@@ -80,7 +81,7 @@
       <div class="container">
         <span class="eyebrow">Support</span>
         <h1>How can we help?</h1>
-        <p>Find a quick answer below, or <a href="#contact">send us a message</a>. A real person replies, usually within one working day.</p>
+        <p>Find a quick answer below, or <a href="contact.html">send us a message</a>. A real person replies, usually within one working day.</p>
       </div>
     </section>
 
@@ -173,72 +174,17 @@
     </section>
 
     <section class="section" id="contact">
-      <div class="container contact">
-        <div class="contact__aside">
-          <span class="eyebrow">Contact</span>
-          <h2 class="h2-sm">Send us a message</h2>
-          <p>Questions about ShiftMate, help with your account, or a privacy request: we read everything and reply personally.</p>
-          <dl>
-            <div><dt>Email</dt><dd><a href="mailto:sabeehdayyanofficial@gmail.com">sabeehdayyanofficial@gmail.com</a></dd></div>
-            <div><dt>Response time</dt><dd>Usually within one working day</dd></div>
-          </dl>
+      <div class="container">
+        <div class="cta">
+          <div>
+            <h2>Still need a hand?</h2>
+            <p>Send us a message and a real person will reply, usually within one working day.</p>
+          </div>
+          <div class="cta__actions">
+            <a class="btn btn--on-ink btn--lg" href="contact.html">Contact us</a>
+            <a class="btn btn--ghost-ink btn--lg" href="mailto:sabeehdayyanofficial@gmail.com">Email us</a>
+          </div>
         </div>
-
-        <form class="form" data-contact-form data-email="sabeehdayyanofficial@gmail.com" action="mailto:sabeehdayyanofficial@gmail.com" method="post" enctype="text/plain" novalidate>
-          <div class="form__status" data-form-status role="status" tabindex="-1" hidden></div>
-          <div class="form__row">
-            <div class="field">
-              <label for="f-name">Your name</label>
-              <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
-              <span class="field__error" id="e-name" data-error-for="name"></span>
-            </div>
-            <div class="field">
-              <label for="f-email">Email</label>
-              <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email">
-              <span class="field__error" id="e-email" data-error-for="email"></span>
-            </div>
-          </div>
-          <div class="form__row">
-            <div class="field">
-              <label for="f-business">Business name <span class="optional">(optional)</span></label>
-              <input id="f-business" name="business" type="text" autocomplete="organization">
-            </div>
-            <div class="field">
-              <label for="f-size">Team size <span class="optional">(optional)</span></label>
-              <select id="f-size" name="teamSize">
-                <option value="">Choose…</option>
-                <option>1–10</option>
-                <option>11–25</option>
-                <option>26–50</option>
-                <option>51–150</option>
-                <option>150+</option>
-              </select>
-            </div>
-          </div>
-          <div class="field">
-            <label for="f-topic">What's it about?</label>
-            <select id="f-topic" name="topic">
-              <option>Question about ShiftMate</option>
-              <option>Help with my account</option>
-              <option>Pricing and plans</option>
-              <option>Privacy or data request</option>
-              <option>Something else</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="f-message">Message</label>
-            <textarea id="f-message" name="message" required aria-describedby="e-message"></textarea>
-            <span class="field__error" id="e-message" data-error-for="message"></span>
-          </div>
-          <div class="visually-hidden" aria-hidden="true">
-            <label for="f-website">Leave this empty</label>
-            <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
-          </div>
-          <div class="form__foot">
-            <p>We'll only use your details to reply. See our <a href="privacy.html">privacy policy</a>.</p>
-            <button class="btn btn--primary btn--lg" type="submit">Send message</button>
-          </div>
-        </form>
       </div>
     </section>
 
@@ -248,7 +194,7 @@
     <div class="container">
       <div class="site-footer__top">
         <div class="site-footer__brand">
-          <a class="brand brand--light" href="./" aria-label="ShiftMate home">
+          <a class="brand brand--light" href="index.html" aria-label="ShiftMate home">
             <svg class="brand__mark" viewBox="21 21 66 66" aria-hidden="true"><rect x="21" y="21" width="66" height="66" rx="16" fill="#E0592A"/><path d="M72.79 47.16A20 20 0 1 1 64 36.68" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M45 54l7 7 18-21" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <span class="brand__name">ShiftMate</span>
           </a>
@@ -268,8 +214,15 @@
             <h2>Help</h2>
             <ul>
               <li><a href="support.html">Support</a></li>
-              <li><a href="support.html#contact">Contact us</a></li>
+              <li><a href="contact.html">Contact us</a></li>
               <li><a href="delete-account.html">Delete your account</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Company</h2>
+            <ul>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
             </ul>
           </div>
           <div>

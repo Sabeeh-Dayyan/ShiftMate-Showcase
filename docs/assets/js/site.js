@@ -265,7 +265,7 @@
     var select = document.querySelector("[data-contact-form] select[name=topic]");
     if (!select) return;
     var topic = new URLSearchParams(window.location.search).get("topic");
-    var map = { pricing: "Pricing and plans", account: "Help with my account", privacy: "Privacy or data request", demo: "Question about ShiftMate" };
+    var map = { pricing: "Pricing and plans", account: "Help with my account", privacy: "Privacy or data request", demo: "Question about ShiftMate", "early-access": "Early access to ShiftMate", iphone: "iPhone app" };
     if (topic && map[topic]) select.value = map[topic];
   }
 
