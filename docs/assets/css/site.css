@@ -565,12 +565,13 @@ input[type="range"] { width: 100%; accent-color: var(--ember-600); height: 28px;
 .site-footer { background: var(--ink-900); color: var(--on-ink-3); padding-top: var(--s-9); padding-bottom: var(--s-6); font-size: 0.9375rem; }
 .site-footer a { color: var(--on-ink-2); text-decoration: none; }
 .site-footer a:hover { color: #fff; }
-.site-footer__top { display: grid; grid-template-columns: 1fr 1.8fr; gap: var(--s-7); padding-bottom: var(--s-8); }
+.site-footer__top { display: grid; grid-template-columns: 0.8fr 2.2fr; gap: var(--s-7); padding-bottom: var(--s-8); }
 .site-footer__brand p { margin-top: var(--s-4); max-width: 26em; }
-.site-footer__cols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-5); }
+.site-footer__cols { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--s-5); }
 .site-footer h2 { font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fff; margin-bottom: var(--s-4); font-weight: 700; }
 .site-footer ul { list-style: none; display: grid; gap: 0.6rem; }
 .site-footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s-3); padding-top: var(--s-5); border-top: 1px solid rgb(255 255 255 / 0.1); font-size: var(--fs-300); }
+@media (max-width: 1100px) { .site-footer__top { grid-template-columns: 1fr; } .site-footer__cols { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: var(--s-6); } }
 @media (max-width: 760px) {
   .site-footer__top { grid-template-columns: 1fr; }
   .site-footer__cols { grid-template-columns: 1fr 1fr; }
@@ -949,3 +950,31 @@ input:focus-visible + .calc-plan-btn { outline: 3px solid var(--ember); outline-
 /* Contact page: on small screens the form comes first */
 @media (max-width: 860px) { .contact .form { order: -1; } }
 .steps--labels li { padding-top: var(--s-4); }
+.help-grid--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 960px) { .help-grid--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .help-grid--4 { grid-template-columns: 1fr; } }
+
+/* ---------- Free rota template ---------- */
+.rota-sheet { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-l); padding: clamp(1rem, 0.75rem + 1.5vw, 2rem); box-shadow: var(--shadow-1); }
+.rota-sheet__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--s-3); margin-bottom: var(--s-4); }
+.rota-sheet__head h2 { font-size: var(--fs-600); }
+.rota-sheet__head p { color: var(--text-2); }
+.rota-sheet__field { display: inline-block; min-width: 9em; border-bottom: 1px solid var(--line-strong); padding: 0 0.25rem; color: var(--ink); }
+.rota-sheet__scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.rota-sheet table { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 0.875rem; }
+.rota-sheet th, .rota-sheet td { border: 1px solid var(--line); padding: 0.55rem 0.5rem; text-align: left; height: 2.6rem; }
+.rota-sheet th { background: var(--paper); color: var(--ink); font-weight: 700; font-size: 0.8125rem; }
+.rota-sheet td[contenteditable]:focus { outline: 2px solid var(--ember); outline-offset: -2px; background: var(--ember-50); }
+.rota-sheet__example td { color: var(--text-3); font-style: italic; }
+.rota-sheet__foot { margin-top: var(--s-3); font-size: var(--fs-300); color: var(--text-3); }
+@media print {
+  @page { size: A4 landscape; margin: 12mm; }
+  .template-page main > section:not(.rota-sheet-section), .template-page .rota-sheet__foot, .template-page .scroll-progress { display: none !important; }
+  .template-page .rota-sheet { border: 0; box-shadow: none; padding: 0; }
+  .template-page .rota-sheet table { min-width: 0; font-size: 11pt; }
+  .template-page .rota-sheet th, .template-page .rota-sheet td { border-color: #888; height: 11mm; }
+  .template-page .rota-sheet-section { padding: 0 !important; }
+}
+
+.strip__list a { color: inherit; text-decoration: none; }
+.strip__list a:hover { color: var(--ember-600); }
