@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sabeeh-dayyan.github.io/ShiftMate-Showcase/sitemap.xml
+Sitemap: https://shiftmaterota.co.uk/sitemap.xml
