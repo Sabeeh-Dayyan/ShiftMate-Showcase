@@ -1,0 +1,19 @@
+# ShiftMate
+
+> ShiftMate is a staff rota app with a time clock and timesheets for shift-based businesses: restaurants, cafés, pubs and bars, shops, cleaning and security firms, hotels and leisure. Website: https://shiftmaterota.co.uk
+
+- Platform: Android phones and tablets. The iPhone app is on its way.
+- Features: rota planning, open shifts and shift swaps, clock-in with a location check, timesheets for payroll, leave, team news, documents, tasks and private pay rates.
+- Pricing: Basic £2.79 and Pro £4.79 per active user a month. You only pay for people who worked that month. 30-day free trial with every feature, no card needed.
+- Made by: Sabeeh Dayyan.
+
+## Pages
+
+- [Features](https://shiftmaterota.co.uk/features): everything the app does
+- [Pricing](https://shiftmaterota.co.uk/pricing): plans and what's included
+- [Security and privacy](https://shiftmaterota.co.uk/security): how team data is protected
+- [About](https://shiftmaterota.co.uk/about): why ShiftMate exists, with facts at a glance
+- [Free staff rota template](https://shiftmaterota.co.uk/free-rota-template): printable, plus a CSV download
+- [Restaurants](https://shiftmaterota.co.uk/restaurants), [Cafés](https://shiftmaterota.co.uk/cafes), [Pubs and bars](https://shiftmaterota.co.uk/pubs-and-bars), [Retail](https://shiftmaterota.co.uk/retail), [Cleaning and security](https://shiftmaterota.co.uk/cleaning-and-security)
+- [Get started](https://shiftmaterota.co.uk/get-started): try the demo or get early access
+- [Contact](https://shiftmaterota.co.uk/contact)

@@ -978,3 +978,11 @@ input:focus-visible + .calc-plan-btn { outline: 3px solid var(--ember); outline-
 
 .strip__list a { color: inherit; text-decoration: none; }
 .strip__list a:hover { color: var(--ember-600); }
+
+/* About: at a glance */
+.glance { display: grid; gap: 0; margin: 0; border-top: 1px solid var(--line); }
+.glance > div { display: grid; grid-template-columns: 9rem 1fr; gap: var(--s-4); padding: var(--s-4) 0; border-bottom: 1px solid var(--line); }
+.glance dt { font-weight: 700; color: var(--text); }
+.glance dd { margin: 0; color: var(--text-2); }
+.glance a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 560px) { .glance > div { grid-template-columns: 1fr; gap: var(--s-1); } }
